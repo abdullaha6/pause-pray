@@ -1,6 +1,6 @@
 # Pause & Pray for Android — Privacy Policy
 
-Updated December 29, 2026
+Updated December 30, 2026
 
 Pause & Pray is developed by Abdullah Ajmal. You can use the app without creating an account. This policy describes Android version 1.4 and explains how earlier versions differ.
 
@@ -8,13 +8,15 @@ Pause & Pray is developed by Abdullah Ajmal. You can use the app without creatin
 
 You can select a district or city manually. If you allow location access, the app can use your approximate or precise location to find a district, calculate travel prayer times or show the Qibla direction. You can change or revoke location permission in Android Settings at any time.
 
-In version 1.4, the app matches coordinates to places on your device. It does not send your GPS coordinates to the developer, GeoNames or Open-Meteo for these lookups. Android supplies location fixes according to your device settings. For example, your device may use network location services.
+In version 1.4, the app matches coordinates to places on your device. Your GPS coordinates stay on your device during these lookups. Android supplies location fixes according to your device settings. For example, your device may use network location services.
 
-Earlier versions may pass coordinates or place names to Android’s Geocoder. Depending on the device, that service can send the information to its provider to identify a place. Earlier versions with Travel Mode may also search online as you type.
+## Offline city search
 
-## Optional online search
+In version 1.4, Travel Mode searches a copy of the GeoNames city list stored on your device. Your search text stays on your device, even when there is no match. The app does not request Android’s internet permission. Google Play and external apps you choose to open may still use the internet.
 
-Version 1.4 searches the bundled city list first. If you choose **Search online**, the app sends your typed search to [Open-Meteo](https://open-meteo.com/en/terms) over HTTPS to find matching places. A search may reveal a place you live in or plan to visit. The provider receives the request URL, IP address and app information and may log requests to operate and protect its service. Enter only the place you want to find. You can use offline search without making this request.
+## Earlier versions
+
+Earlier releases may pass coordinates or place names to Android’s Geocoder. Depending on the device, that service can send the information to its provider to identify a place. Earlier versions with Travel Mode may also send city searches as you type to [Open-Meteo](https://open-meteo.com/en/terms) over HTTPS. Searches may reveal where you live or plan to visit. The provider receives the request URL, IP address and app information and may log requests to operate and protect its service.
 
 ## Saved information and your controls
 
